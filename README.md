@@ -26,7 +26,11 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+<img width="341" height="234" alt="image" src="https://github.com/user-attachments/assets/acac6f11-d2e4-4357-b249-6852e3cb41c3" />
+
 # Output:
+<img width="158" height="96" alt="image" src="https://github.com/user-attachments/assets/7bf6591d-61d1-448e-8aaf-0b30622eac38" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +61,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+<img width="352" height="397" alt="image" src="https://github.com/user-attachments/assets/7f4b5847-2ea0-4846-95e7-c4e965542804" />
+
 # Output:
+<img width="237" height="74" alt="image" src="https://github.com/user-attachments/assets/8af51a98-e413-4e5b-9a80-940e0c49df83" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +89,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+<img width="348" height="381" alt="image" src="https://github.com/user-attachments/assets/0a10115e-ba78-469c-be5c-5f95040401cf" />
+
 # Output:
+<img width="216" height="82" alt="image" src="https://github.com/user-attachments/assets/0bc8fc80-ef8c-466e-9f3f-c98a222355b4" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,7 +132,47 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
+```c
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    // Arithmetic operations
+    printf("\nArithmetic Operations:\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+
+    if (b != 0)
+    {
+        printf("Division = %d\n", a / b);
+        printf("Modulus = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division and Modulus are not possible\n");
+    }
+
+    // Bitwise operations
+    printf("\nBitwise Operations:\n");
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left Shift (a << 1) = %d\n", a << 1);
+    printf("Right Shift (a >> 1) = %d\n", a >> 1);
+
+    return 0;
+}
+```
 # Output:
+<img width="204" height="317" alt="image" src="https://github.com/user-attachments/assets/b9ae5119-42b9-491b-84ce-5102cd4237a3" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +217,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+<img width="425" height="531" alt="image" src="https://github.com/user-attachments/assets/a17cc9c8-b650-4c4e-aefb-15b694082c57" />
+
 # Output:
+<img width="362" height="573" alt="image" src="https://github.com/user-attachments/assets/f377d243-4fae-4a7c-92aa-0b17823337dd" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
