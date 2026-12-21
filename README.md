@@ -26,7 +26,11 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+<img width="340" height="226" alt="image" src="https://github.com/user-attachments/assets/6e872041-2b01-487f-bb5b-f946e0010a26" />
+
 # Output:
+<img width="153" height="92" alt="image" src="https://github.com/user-attachments/assets/448a6fe8-c3a1-49e9-8554-2702ae908c7c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +61,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+<img width="343" height="388" alt="image" src="https://github.com/user-attachments/assets/34f7e52c-20d0-4c51-b222-ba62eef405b6" />
+
 # Output:
+<img width="162" height="74" alt="image" src="https://github.com/user-attachments/assets/ca7315d9-0888-4d5f-9f0b-af8adacdd2cd" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +89,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+<img width="318" height="377" alt="image" src="https://github.com/user-attachments/assets/c6299c4a-0fcd-4c1d-9bcf-4af12083c5b3" />
+
 # Output:
+<img width="198" height="97" alt="image" src="https://github.com/user-attachments/assets/f9681d44-dcb0-4cdf-ab3a-1ffb50462a7f" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -90,7 +102,7 @@ Thus, the program was implemented and executed successfully, and the required ou
   Build a C program to perform arithmetic and bitwise operations on two integers entered by the user. The program should display: Arithmetic operations: addition, subtraction, multiplication, division, and remainder. Bitwise operations: AND, OR, XOR, left shift, right shift, and NOT.
 # Date : 
 # Aim:
-  To build a C program that takes two integers as input and demonstrates the arithmetic and bitwise operations, displaying the results of each operation.
+ To build a C program that takes tw0 integers as input and demonstrates the arithmetic and bitwise operations, displaying the results of each operation.
 # Algorithm:
 ### Step 1:
   Start
@@ -120,7 +132,46 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    // Arithmetic operations
+    printf("\nArithmetic Operations:\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+
+    if (b != 0)
+    {
+        printf("Division = %d\n", a / b);
+        printf("Modulus = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division and Modulus are not possible\n");
+    }
+
+    // Bitwise operations
+    printf("\nBitwise Operations:\n");
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left Shift (a << 1) = %d\n", a << 1);
+    printf("Right Shift (a >> 1) = %d\n", a >> 1);
+
+    return 0;
+}
+```
 # Output:
+<img width="186" height="335" alt="image" src="https://github.com/user-attachments/assets/f3b0cf4a-69a9-4d82-affd-cefd72f96175" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +216,13 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+
+<img width="422" height="547" alt="image" src="https://github.com/user-attachments/assets/8770d59f-1be7-48fc-a5fd-5d6012c02a95" />
+
 # Output:
+
+<img width="554" height="639" alt="image" src="https://github.com/user-attachments/assets/dfc974a8-00de-4303-bd3b-c2d03ab43455" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
